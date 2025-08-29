@@ -10,7 +10,7 @@ information.
 I am getting more into cars and what happens under the hood, and at the same
 time I am curious about making nicely developed UIs (the rapid prototyping
 UI course from CU Boulder was one of my favorite series to date). Combining
-these two hobbies seems like a natural move to learn more about all of these
+these two hobbies seem like a natural move to learn more about all of these
 complex topics at once.
 
 ## System Level Block Diagram
@@ -32,8 +32,12 @@ highlight Yocto as something to be familiar with as part of the job.
 This project relies on other sources for handling and managing the bluetooth
 connectivity of the Raspberry Pi to the OBDII reader.
 
+Linux and Raspberry Pi Bluetooth control:
  - `bluetooth`
  - `bluez`
+
+Display and user control:
+ - `libgpiod`
  - `adafruit-oled-bonnet`
  - - personal library for controlling the Adafruit OLED bonnet
 
@@ -46,7 +50,9 @@ use many programs together to make a system run.
  - - Incremental build systems
  - Cross compilation
  - Submodules
- - Licensure and open source etiquette
+ - Licensing and open-source etiquette
+ - Talking to/from files
+ - - `ioctl`
 
 # New Content
 
@@ -59,5 +65,13 @@ use many programs together to make a system run.
 # Shared Material
 
 # Source Code Organization
+
+The source code will be split depending on implementation and build. Implementation code will be stored under [my GitHub account](https://github.com/TheDavo). Yocto and build system related content will be stored in [the project's repository](https://github.com/cu-ecen-aeld/final-project-TheDavo).
+
+For the implementation, there will be multiple repos that will be used:
+ - davo-gauge
+ - - Final project implementation repository
+ - adafruit-oled-bonnet
+ - - Driver for controlling the SSD1306 display and GPIO buttons
 
 # Schedule Page
