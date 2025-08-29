@@ -4,6 +4,8 @@
 |-------|----------|--------|-------|------------|
 | Create a block diagram | Sprint 0 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/1 |
 | Order components | Sprint 0 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/2 |
+| Build Yocto base | Sprint 1 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/3 |
+| Create gauge UI components | Sprint 1 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/4 |
 
 
 ## Status Icons
