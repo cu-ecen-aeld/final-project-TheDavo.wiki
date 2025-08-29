@@ -69,9 +69,14 @@ use many programs together to make a system run.
 The source code will be split depending on implementation and build. Implementation code will be stored under [my GitHub account](https://github.com/TheDavo). Yocto and build system related content will be stored in [the project's repository](https://github.com/cu-ecen-aeld/final-project-TheDavo).
 
 For the implementation, there will be multiple repos that will be used:
- - davo-gauge
+ - [OLEDrive](https://github.com/TheDavo/OLEDrive)
  - - Final project implementation repository
  - adafruit-oled-bonnet
  - - Driver for controlling the SSD1306 display and GPIO buttons
 
 # Schedule Page
+
+[Issues Overview](https://github.com/users/TheDavo/projects/1/views/1)
+
+[Schedule Overview](https://github.com/cu-ecen-aeld/final-project-TheDavo/wiki/Schedule-Overview)
+
