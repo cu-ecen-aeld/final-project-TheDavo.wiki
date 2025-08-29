@@ -1,5 +1,11 @@
 # Project Backlog
 
+| Issue | Target Milestone | Status | Owner | Issue Link |
+|-------|----------|--------|-------|------------|
+| Create a block diagram | Sprint 0 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/1 |
+| Order components | Sprint 0 | ❌ | Davit | https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/2 |
+
+
 ## Status Icons
 
 ❌ Not started (Issue should include DoD)
@@ -10,6 +16,3 @@
 
 🔴 Blocked (Issue should include DoD and contain link to blocker)
 
-| Target Milestone | Status | Owner | Issue Link |
-|------------------|--------|-------|------------|
-| Sprint 0 | ❌ | Owner | |
