@@ -78,6 +78,8 @@ For the implementation, there will be multiple repos that will be used:
 
 # Schedule Page
 
+This is a solo-dev project, with Davit being the project lead and developer.
+
 [Issues Overview](https://github.com/users/TheDavo/projects/1/views/1)
 
 [Schedule Overview](https://github.com/cu-ecen-aeld/final-project-TheDavo/wiki/Schedule-Overview)
