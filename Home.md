@@ -15,6 +15,8 @@ complex topics at once.
 
 ## System Level Block Diagram
 
+![OLEDrive system block diagram](https://github.com/cu-ecen-aeld/final-project-TheDavo/blob/main/docs/assets/aesd_final_project_system_block_diagram.drawio.png)
+
 # Target Build System
 
 This project will use the Yocto build system.
