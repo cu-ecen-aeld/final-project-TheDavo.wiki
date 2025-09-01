@@ -17,11 +17,30 @@ complex topics at once.
 
 ![OLEDrive system block diagram](https://github.com/cu-ecen-aeld/final-project-TheDavo/blob/main/docs/assets/aesd_final_project_system_block_diagram.drawio.png)
 
+## Software Development
+
+Packages already exist in Python for Bluetooth control and OBD readers, most
+notably `python3-obd`, which even has a recipe in the `meta-python` layer!
+
+That module is used in reference to OLEDrive's OBD API implementation.
+
+To understand how to communicate with Bluetooth using C, [Bluetooth for Programmers](https://people.csail.mit.edu/rudolph/Teaching/Articles/BTBook.pdf)
+is used as a reference.
+
+Drawing the information to the SSD1306 display is done using my own library.
+
 # Target Build System
 
 This project will use the Yocto build system.
 This project uses Yocto because many job listings for Linux embedded roles
 highlight Yocto as something to be familiar with as part of the job.
+
+Existing meta layers
+ - openembedded 
+ - meta-raspberrypi
+
+Custom meta layers
+ - meta-OLEDrive
 
 # Hardware Platform
 
@@ -35,7 +54,7 @@ This project relies on other sources for handling and managing the bluetooth
 connectivity of the Raspberry Pi to the OBDII reader.
 
 Linux and Raspberry Pi Bluetooth control:
- - `bluetooth`
+ - `libbluetooth`
  - `bluez`
 
 Display and user control:
@@ -54,6 +73,7 @@ use many programs together to make a system run.
  - Submodules
  - Licensing and open-source etiquette
  - Talking to/from files
+ - - sockets
  - - `ioctl`
 
 # New Content
@@ -62,7 +82,6 @@ use many programs together to make a system run.
  - GPIO pin control
  - I2C communication (for SSD1306 control)
  - OBDII protocol and interfacing with external sensors/components
- - User Experience and designing for a target audience
 
 # Shared Material
 
