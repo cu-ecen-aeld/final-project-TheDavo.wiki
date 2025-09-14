@@ -4,11 +4,26 @@ This project combines multiple external tools with the content learned in this
 class to make an api/server for sending display information from an SSD1306
 display to a frontend client, such as a web browser.
 
+The [Adafruit OLED Bonnet](https://www.adafruit.com/product/3531) has GPIO
+buttons in addition to the OLED display, opening up opportunities for small
+tool and UI development. The goal of this project is to develop a library
+for controlling the bonnet, and a method for sending the display information
+to a client for external display, such as a web browser.
+
+Having duplex communication also opens up the possibility of having the client
+draw on the display.
+
 ## System Level Block Diagram
 
-TBD
+![final project hardware diagram](https://github.com/cu-ecen-aeld/final-project-TheDavo/blob/main/docs/assets/hardware_system_diagram.drawio.png)
 
 ## Software Development
+To send the display information over, a server and client setup used in the
+class will be used. Sockets are used for this communication.
+
+An event management system is used for managing when to display updates to
+the screen, and how to handle time ticks and user input for the example
+codes.
 
 Drawing the information to the SSD1306 display is done using my own library.
 
@@ -23,7 +38,7 @@ Existing meta layers
  - meta-raspberrypi
 
 Custom meta layers
- - meta-from1306
+ - meta-hatpaint
 
 # Hardware Platform
 
@@ -63,7 +78,7 @@ use many programs together to make a system run.
 The source code will be split depending on implementation and build. Implementation code will be stored under [my GitHub account](https://github.com/TheDavo). Yocto and build system related content will be stored in [the project's repository](https://github.com/cu-ecen-aeld/final-project-TheDavo).
 
 For the implementation, there will be multiple repos that will be used:
- - [from1306](https://github.com/TheDavo/from1306)
+ - [hatpaint](https://github.com/TheDavo/hatpaint)
  - - Final project implementation repository
  - adafruit-oled-bonnet
  - - Driver for controlling the SSD1306 display and GPIO buttons
