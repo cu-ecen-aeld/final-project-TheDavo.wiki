@@ -2,10 +2,11 @@
 
 | Issue | Target Milestone | Status | Owner | Issue Link |
 |-------|----------|--------|-------|------------|
-| Create a block diagram | Sprint 0 | ✔️ | Davit | [OLEDrive-1](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/1) |
-| Order components | Sprint 0 | ✔️ | Davit | [OLEDrive-2](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/2) |
-| Create gauge UI components | Sprint 1 | ➕ | Davit | [OLEDrive-4](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/4) |
-| Build Yocto base | Sprint 2 | ❌ | Davit | [OLEDrive-3](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/3) |
+| Create a block diagram | Sprint 0 | ✔️ | Davit | [FinalProject-1](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/1) |
+| Order components | Sprint 0 | ✔️ | Davit | [FinalProject-2](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/2) |
+| Create socket application | Sprint 1 | ➕ | Davit | [FinalProject-6](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/6) |
+| Create frontend viewer application | Sprint 1 | ➕ | Davit | [FinalProject-7](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/7) |
+| Build Yocto base | Sprint 2 | ❌ | Davit | [FinalProject-3](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/3) |
 
 
 
