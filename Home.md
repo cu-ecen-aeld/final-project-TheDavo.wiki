@@ -52,6 +52,11 @@ Display and user control:
  - `adafruit-oled-bonnet`
  - - personal library for controlling the Adafruit OLED bonnet
 
+TUI:
+The Bubbletea framework is used to create the TUI for rendering the SSD1306 display data
+ - `charmbracelet/bubbletea`
+ - `charmbracelet/lipgloss`
+
 # Previously Discussed Content
 
 This project mainly makes use of the build systems and understanding how to
@@ -70,6 +75,8 @@ use many programs together to make a system run.
 
  - GPIO pin control
  - I2C communication (for SSD1306 control)
+ - Golang
+ - - TUI development
 
 # Shared Material
 
