@@ -87,6 +87,8 @@ The source code will be split depending on implementation and build. Implementat
 For the implementation, there will be multiple repos that will be used:
  - [bonnetmirror](https://github.com/TheDavo/bonnetmirror)
  - - Final project implementation repository
+ - [bonnetmirror_client](https://github.com/TheDavo/bonnetmirror_client)
+ - - Client-side TUI that mirrors the OLED display
  - adafruit-oled-bonnet
  - - Driver for controlling the SSD1306 display and GPIO buttons
 
