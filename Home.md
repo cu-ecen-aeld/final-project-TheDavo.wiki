@@ -25,6 +25,10 @@ An event management system is used for managing when to display updates to
 the screen, and how to handle time ticks and user input for the example
 codes.
 
+## Software State Diagram
+
+![final project high-level software diagram](https://github.com/cu-ecen-aeld/final-project-TheDavo/blob/main/docs/assets/software_state_diagram.drawio.png)
+
 Drawing the information to the SSD1306 display is done using my own library.
 
 # Target Build System
