@@ -104,6 +104,15 @@ This is a solo-dev project, with Davit being the project lead and developer.
 
 [Schedule Overview](https://github.com/cu-ecen-aeld/final-project-TheDavo/wiki/Schedule-Overview)
 
+# Future Efforts
+
+Aside from the Yocto image side of things, there are updates that `bonnetmirror` could use
+that I would enjoy working on:
+
+1. Two-way communication (allow client to send "GPIO" commands) server <--> client
+2. Create `bonnetmirror` struct/object so that the setup is easier
+3. UI icons to show connection status between server and client
+
 # Video, Challenges, and Lessons Learned
 
 The video demonstrates the ability to run the `bonnetmirror` command from the Raspberry Pi 4 Yocto
