@@ -104,11 +104,11 @@ This is a solo-dev project, with Davit being the project lead and developer.
 
 [Schedule Overview](https://github.com/cu-ecen-aeld/final-project-TheDavo/wiki/Schedule-Overview)
 
-# Video
+# Video, Challenges, and Lessons Learned
 
 The video demonstrates the ability to run the `bonnetmirror` command from the Raspberry Pi 4 Yocto
 image, connect via a TUI from the client, and show the display data on the client's terminal.
 
-
 [OneDrive Video Link](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/dakh1002_colorado_edu/ERujdQnbW6ZLrXffkrJWFU8BpQxVre75QOlgrvLTvftLhw)
 
+More in-depth discussion can be found on the wiki page: [video, challenges, and lessons learned](https://github.com/cu-ecen-aeld/final-project-TheDavo/wiki/Video,-Challenges,-and-Lessons-Learned).
