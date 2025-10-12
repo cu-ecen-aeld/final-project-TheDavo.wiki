@@ -6,8 +6,8 @@
 | Order components | Sprint 1 | ✔️ | Davit | [FinalProject-2](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/2) |
 | Create socket application | Sprint 2 | ✔️ | Davit | [FinalProject-6](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/6) |
 | Create frontend viewer application | Sprint 2 | ✔️ | Davit | [FinalProject-7](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/7) |
-| Build Yocto base | Sprint 3 | ➕ | Davit | [FinalProject-3](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/3) |
-| Build Yocto run guide| Sprint 3 | ➕ | Davit | [FinalProject-8](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/8) |
+| Build Yocto base | Sprint 3 | ✔️ | Davit | [FinalProject-3](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/3) |
+| Build Yocto run guide| Sprint 3 | ✔️ | Davit | [FinalProject-8](https://github.com/cu-ecen-aeld/final-project-TheDavo/issues/8) |
 
 
 ## Status Icons
